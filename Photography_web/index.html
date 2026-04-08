@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet" />
+    <title>Jeremy Hutson | Fashion Photography</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <!-- LOADER -->
+    <div id="loader">
+      <div class="loader-text">JEREMY <span>HUTSON</span></div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox">
+      <button class="lightbox__close" onclick="closeLightbox()"><i class="ri-close-line"></i></button>
+      <img id="lightbox-img" src="" alt="Portfolio Image" />
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" onclick="closeMobileMenu()">About</a>
+      <a href="#services" onclick="closeMobileMenu()">Services</a>
+      <a href="#portfolio" onclick="closeMobileMenu()">Portfolio</a>
+      <a href="#pricing" onclick="closeMobileMenu()">Pricing</a>
+      <a href="#booking" onclick="closeMobileMenu()">Book Now</a>
+      <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+      <div class="nav__inner">
+        <div class="nav__logo">
+          <img src="assets/logo.png" alt="Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <span style="display:none;font-size:1.4rem;font-weight:700;color:var(--white);">JH</span>
+        </div>
+        <ul class="nav__links">
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#portfolio">PORTFOLIO</a></li>
+          <li><a href="#pricing">PRICING</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+          <li><a href="#booking" class="nav__cta">BOOK NOW</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== 1. HERO ===== -->
+    <section id="hero" style="background-image: url('assets/header.jpg'); background-size: cover; background-position: center;">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h3>Jeremy Hutson</h3>
+        <h1>Fashion</h1>
+        <h2>Photography</h2>
+        <a href="#portfolio" class="hero__btn">
+          <span class="hero__btn-text">OUR OFFER</span>
+          <span class="hero__btn-icon"><i class="ri-arrow-right-line"></i></span>
+        </a>
+      </div>
+      <a href="#about" class="hero__scroll">
+        <i class="ri-mouse-fill"></i>
+        SCROLL
+      </a>
+      <div class="hero__socials">
+        <a href="#"><i class="ri-dribbble-fill"></i></a>
+        <a href="#"><i class="ri-instagram-line"></i></a>
+        <a href="#"><i class="ri-youtube-fill"></i></a>
+      </div>
+    </section>
+
+    <!-- ===== 2. ABOUT ===== -->
+    <section id="about">
+      <div class="section__inner">
+        <div class="about__grid">
+          <div class="about__image-wrap reveal-left">
+            <img src="assets/about us.jpg" alt="Jeremy Hutson" />
+          </div>
+          <div class="about__text reveal-right">
+            <span class="section__tag">About Me</span>
+            <h2 class="section__title">The Artist<br><span>Behind</span> the Lens</h2>
+            <div class="divider"></div>
+            <p>I am a professional fashion photographer with 5+ years of experience capturing the soul of every moment. My work blends cinematic storytelling with editorial precision — creating images that breathe, move, and endure.</p>
+            <p>From high-fashion editorials to intimate family portraits, I approach every shoot with the same dedication: to craft something extraordinary from the ordinary.</p>
+            <div class="about__points">
+              <div class="about__point"><i class="ri-medal-line"></i> Award-Winning Work</div>
+              <div class="about__point"><i class="ri-palette-line"></i> Editorial & Cinematic Style</div>
+              <div class="about__point"><i class="ri-camera-3-line"></i> 5+ Years Experience</div>
+              <div class="about__point"><i class="ri-heart-line"></i> Passion-Driven</div>
+            </div>
+            <div class="about__stats">
+              <div class="stat-item"><h4>100+</h4><p>Projects Done</p></div>
+              <div class="stat-item"><h4>50+</h4><p>Happy Clients</p></div>
+              <div class="stat-item"><h4>20</h4><p>Awards Won</p></div>
+            </div>
+            <div class="about__signature">Jeremy Hutson</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. SERVICES ===== -->
+    <section id="services">
+      <div class="section__inner">
+        <span class="section__tag reveal">What I Offer</span>
+        <h2 class="section__title reveal">My Photography<br><span>Services</span></h2>
+        <div class="divider reveal"></div>
+        <div class="services__grid">
+
+          <div class="service__card reveal">
+            <img src="assets/Fashion 4.jpg" alt="Fashion Photography" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;" />
+            <div class="service__icon"><i class="ri-shirt-line"></i></div>
+            <h3>Fashion Photography</h3>
+            <p>Editorial shoots, lookbooks, and high-fashion campaigns that make your brand impossible to ignore.</p>
+            <a href="#" class="service__link">Learn More <i class="ri-arrow-right-line"></i></a>
+          </div>
+
+          <div class="service__card reveal">
+            <img src="assets/wedding 1.jpg" alt="Wedding Photography" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;" />
+            <div class="service__icon"><i class="ri-heart-3-line"></i></div>
+            <h3>Wedding Photography</h3>
+            <p>Timeless, emotional storytelling that captures every tear, every smile, every stolen glance.</p>
+            <a href="#" class="service__link">Learn More <i class="ri-arrow-right-line"></i></a>
+          </div>
+
+          <div class="service__card reveal">
+            <img src="assets/family 2.jpg" alt="Family Shoots" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;" />
+            <div class="service__icon"><i class="ri-group-line"></i></div>
+            <h3>Family Shoots</h3>
+            <p>Natural, candid portraits that freeze your family's love story in time — forever.</p>
+            <a href="#" class="service__link">Learn More <i class="ri-arrow-right-line"></i></a>
+          </div>
+
+          <div class="service__card reveal">
+            <img src="assets/Branding 1.jpg" alt="Business & Branding" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;" />
+            <div class="service__icon"><i class="ri-briefcase-line"></i></div>
+            <h3>Business & Branding</h3>
+            <p>Professional headshots and brand imagery that tell your story before you say a word.</p>
+            <a href="#" class="service__link">Learn More <i class="ri-arrow-right-line"></i></a>
+          </div>
+
+          <div class="service__card reveal">
+            <img src="assets/event 1.jpg" alt="Event Coverage" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;" />
+            <div class="service__icon"><i class="ri-calendar-event-line"></i></div>
+            <h3>Event Coverage</h3>
+            <p>Complete event documentation — galas, launches, concerts — captured with precision.</p>
+            <a href="#" class="service__link">Learn More <i class="ri-arrow-right-line"></i></a>
+          </div>
+
+          <div class="service__card reveal">
+            <img src="assets/Fashion 6.jpg" alt="Portrait Sessions" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;" />
+            <div class="service__icon"><i class="ri-user-3-line"></i></div>
+            <h3>Portrait Sessions</h3>
+            <p>Individual portraits that reveal personality, confidence, and beauty with stunning depth.</p>
+            <a href="#" class="service__link">Learn More <i class="ri-arrow-right-line"></i></a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. PORTFOLIO ===== -->
+    <section id="portfolio">
+      <div class="section__inner">
+        <span class="section__tag reveal">My Work</span>
+        <h2 class="section__title reveal">Featured<br><span>Portfolio</span></h2>
+        <div class="divider reveal"></div>
+        <div class="portfolio__filters reveal">
+          <button class="filter__btn active" data-filter="all">All</button>
+          <button class="filter__btn" data-filter="fashion">Fashion</button>
+          <button class="filter__btn" data-filter="wedding">Wedding</button>
+          <button class="filter__btn" data-filter="portrait">Portrait</button>
+          <button class="filter__btn" data-filter="commercial">Commercial</button>
+        </div>
+        <div class="portfolio__grid">
+
+          <div class="portfolio__item wide" data-category="fashion">
+            <img src="assets/Fashion 1.jpg" alt="Neon Dreams" onclick="openLightbox(this.src)" />
+            <div class="portfolio__overlay">
+              <div class="portfolio__overlay-content"><h4>Neon Dreams</h4><span>Fashion Editorial</span></div>
+            </div>
+            <div class="portfolio__zoom"><i class="ri-zoom-in-line"></i></div>
+          </div>
+
+          <div class="portfolio__item" data-category="portrait">
+            <img src="assets/Fashion 2.jpg" alt="Golden Hour" onclick="openLightbox(this.src)" />
+            <div class="portfolio__overlay"><div class="portfolio__overlay-content"><h4>Golden Hour</h4><span>Portrait</span></div></div>
+            <div class="portfolio__zoom"><i class="ri-zoom-in-line"></i></div>
+          </div>
+
+          <div class="portfolio__item" data-category="portrait">
+            <img src="assets/Fashion 3.jpg" alt="Urban Soul" onclick="openLightbox(this.src)" />
+            <div class="portfolio__overlay"><div class="portfolio__overlay-content"><h4>Urban Soul</h4><span>Portrait</span></div></div>
+            <div class="portfolio__zoom"><i class="ri-zoom-in-line"></i></div>
+          </div>
+
+          <div class="portfolio__item" data-category="wedding">
+            <img src="assets/wedding 1.jpg" alt="Forever Yours" onclick="openLightbox(this.src)" />
+            <div class="portfolio__overlay"><div class="portfolio__overlay-content"><h4>Forever Yours</h4><span>Wedding</span></div></div>
+            <div class="portfolio__zoom"><i class="ri-zoom-in-line"></i></div>
+          </div>
+
+          <div class="portfolio__item" data-category="wedding">
+            <img src="assets/wedding 2.jpg" alt="Garden Vows" onclick="openLightbox(this.src)" />
+            <div class="portfolio__overlay"><div class="portfolio__overlay-content"><h4>Garden Vows</h4><span>Wedding</span></div></div>
+            <div class="portfolio__zoom"><i class="ri-zoom-in-line"></i></div>
+          </div>
+
+          <div class="portfolio__item wide" data-category="commercial">
+            <img src="assets/Branding 2.jpg" alt="Brand Story" onclick="openLightbox(this.src)" />
+            <div class="portfolio__overlay"><div class="portfolio__overlay-content"><h4>Brand Story</h4><span>Commercial</span></div></div>
+            <div class="portfolio__zoom"><i class="ri-zoom-in-line"></i></div>
+          </div>
+
+          <div class="portfolio__item" data-category="fashion">
+            <img src="assets/Fashion 5.jpg" alt="Velvet Touch" onclick="openLightbox(this.src)" />
+            <div class="portfolio__overlay"><div class="portfolio__overlay-content"><h4>Velvet Touch</h4><span>Fashion</span></div></div>
+            <div class="portfolio__zoom"><i class="ri-zoom-in-line"></i></div>
+          </div>
+
+          <div class="portfolio__item" data-category="fashion">
+            <img src="assets/Fashion 6.jpg" alt="Edge & Grace" onclick="openLightbox(this.src)" />
+            <div class="portfolio__overlay"><div class="portfolio__overlay-content"><h4>Edge &amp; Grace</h4><span>Fashion</span></div></div>
+            <div class="portfolio__zoom"><i class="ri-zoom-in-line"></i></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. TESTIMONIALS ===== -->
+    <section id="testimonials">
+      <div class="section__inner">
+        <span class="section__tag reveal">Client Love</span>
+        <h2 class="section__title reveal">What Clients<br><span>Say</span></h2>
+        <div class="divider reveal"></div>
+        <div class="testimonials__grid">
+          <div class="testimonial__card reveal">
+            <div class="testimonial__quote">"</div>
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text">Amazing work! The photos were stunning and professional. Jeremy truly captured our wedding day perfectly — every emotion, every detail. We couldn't be happier.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">
+                <i class="ri-user-3-line"></i>
+              </div>
+              <div><div class="testimonial__name">Sarah & Michael</div><div class="testimonial__role">Wedding Couple</div></div>
+            </div>
+          </div>
+          <div class="testimonial__card reveal">
+            <div class="testimonial__quote">"</div>
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text">Working with Jeremy was an absolute dream. He understood our brand vision immediately and delivered editorial shots that elevated our entire campaign.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar"><i class="ri-user-3-line"></i></div>
+              <div><div class="testimonial__name">Nia Clarke</div><div class="testimonial__role">Fashion Brand Director</div></div>
+            </div>
+          </div>
+          <div class="testimonial__card reveal">
+            <div class="testimonial__quote">"</div>
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text">Our family portraits are breathtaking. Jeremy has this incredible ability to make everyone feel natural and relaxed in front of the camera. Pure talent.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar"><i class="ri-user-3-line"></i></div>
+              <div><div class="testimonial__name">The Johnson Family</div><div class="testimonial__role">Family Shoot Client</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. STATS ===== -->
+    <section id="stats">
+      <div class="stats__grid">
+        <div class="stats__item reveal">
+          <i class="ri-camera-3-line"></i>
+          <h3>100+</h3>
+          <p>PROJECTS COMPLETED</p>
+        </div>
+        <div class="stats__item reveal">
+          <i class="ri-group-line"></i>
+          <h3>50+</h3>
+          <p>HAPPY CLIENTS</p>
+        </div>
+        <div class="stats__item reveal">
+          <i class="ri-calendar-line"></i>
+          <h3>5+</h3>
+          <p>YEARS EXPERIENCE</p>
+        </div>
+        <div class="stats__item reveal">
+          <i class="ri-medal-line"></i>
+          <h3>20</h3>
+          <p>AWARDS WON</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. PRICING ===== -->
+    <section id="pricing">
+      <div class="section__inner">
+        <span class="section__tag reveal">Packages</span>
+        <h2 class="section__title reveal">Simple, Honest<br><span>Pricing</span></h2>
+        <div class="divider reveal"></div>
+        <div class="pricing__grid">
+
+          <div class="pricing__card reveal">
+            <div class="pricing__header">
+              <h3>Basic</h3>
+              <p>Perfect for individual sessions</p>
+            </div>
+            <div class="pricing__price">
+              <span class="pricing__currency">$</span>
+              <span class="pricing__amount">199</span>
+              <span class="pricing__period">/ session</span>
+            </div>
+            <div class="pricing__features">
+              <div class="pricing__feature"><i class="ri-check-line"></i> 1 Hour Shoot</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> 20 Edited Photos</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Basic Color Grading</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Online Gallery</div>
+              <div class="pricing__feature disabled"><i class="ri-close-line"></i> Print Rights</div>
+              <div class="pricing__feature disabled"><i class="ri-close-line"></i> Rush Delivery</div>
+            </div>
+            <div class="pricing__footer">
+              <button class="pricing__btn" onclick="document.getElementById('booking').scrollIntoView()">Book Now</button>
+            </div>
+          </div>
+
+          <div class="pricing__card featured reveal">
+            <div class="featured__badge">POPULAR</div>
+            <div class="pricing__header">
+              <h3>Standard</h3>
+              <p>Ideal for couples and brands</p>
+            </div>
+            <div class="pricing__price">
+              <span class="pricing__currency">$</span>
+              <span class="pricing__amount">499</span>
+              <span class="pricing__period">/ session</span>
+            </div>
+            <div class="pricing__features">
+              <div class="pricing__feature"><i class="ri-check-line"></i> 3 Hours Shoot</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> 50 Edited Photos</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Advanced Color Grading</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Online Gallery</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Full Print Rights</div>
+              <div class="pricing__feature disabled"><i class="ri-close-line"></i> Rush Delivery</div>
+            </div>
+            <div class="pricing__footer">
+              <button class="pricing__btn" onclick="document.getElementById('booking').scrollIntoView()">Book Now</button>
+            </div>
+          </div>
+
+          <div class="pricing__card reveal">
+            <div class="pricing__header">
+              <h3>Premium</h3>
+              <p>Full day luxury experience</p>
+            </div>
+            <div class="pricing__price">
+              <span class="pricing__currency">$</span>
+              <span class="pricing__amount">999</span>
+              <span class="pricing__period">/ session</span>
+            </div>
+            <div class="pricing__features">
+              <div class="pricing__feature"><i class="ri-check-line"></i> Full Day Shoot</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Unlimited Photos</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Premium Editing & Retouching</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Private Online Gallery</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Full Commercial Rights</div>
+              <div class="pricing__feature"><i class="ri-check-line"></i> Rush 48hr Delivery</div>
+            </div>
+            <div class="pricing__footer">
+              <button class="pricing__btn" onclick="document.getElementById('booking').scrollIntoView()">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8. BEHIND THE SCENES ===== -->
+    <section id="bts" style="background-image: url('assets/Fashion 3.jpg'); background-size: cover; background-position: center;">
+      <div class="bts__overlay"></div>
+      <div class="bts__content reveal">
+        <span class="section__tag" style="color:rgba(255,255,255,0.7)">Behind the Lens</span>
+        <h2 class="section__title" style="font-size:clamp(2rem,4vw,3rem)">See How I<br>Capture Moments</h2>
+        <button class="bts__play" onclick="document.getElementById('bts-video-modal').style.display='flex'">
+          <i class="ri-play-fill" style="margin-left:3px"></i>
+        </button>
+        <p>Step inside my creative process — from set design to final shot. Every frame is intentional, every moment considered.</p>
+      </div>
+    </section>
+
+    <!-- VIDEO MODAL -->
+    <div id="bts-video-modal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:9999;align-items:center;justify-content:center;">
+      <button onclick="document.getElementById('bts-video-modal').style.display='none';document.getElementById('bts-video').pause();" style="position:absolute;top:20px;right:30px;background:none;border:none;color:white;font-size:2rem;cursor:pointer;"><i class="ri-close-line"></i></button>
+      <video id="bts-video" src="assets/video.mp4" controls style="max-width:90%;max-height:80vh;border-radius:8px;"></video>
+    </div>
+
+    <!-- ===== 9. BOOKING ===== -->
+    <section id="booking">
+      <div class="section__inner">
+        <span class="section__tag reveal">Book a Session</span>
+        <h2 class="section__title reveal">Let's Create<br><span>Together</span></h2>
+        <div class="divider reveal"></div>
+        <div class="booking__grid">
+          <div class="booking__info reveal-left">
+            <p>Ready to capture something extraordinary? Fill out the form and I'll get back to you within 24 hours to discuss your vision and schedule your session.</p>
+            <div class="booking__detail">
+              <div class="booking__detail-icon"><i class="ri-phone-line"></i></div>
+              <div class="booking__detail-text"><p>Phone</p><span>+1 (555) 123-4567</span></div>
+            </div>
+            <div class="booking__detail">
+              <div class="booking__detail-icon"><i class="ri-mail-line"></i></div>
+              <div class="booking__detail-text"><p>Email</p><span>hello@jeremyhutson.com</span></div>
+            </div>
+            <div class="booking__detail">
+              <div class="booking__detail-icon"><i class="ri-map-pin-line"></i></div>
+              <div class="booking__detail-text"><p>Location</p><span>Los Angeles, California</span></div>
+            </div>
+            <div class="booking__detail">
+              <div class="booking__detail-icon"><i class="ri-time-line"></i></div>
+              <div class="booking__detail-text"><p>Response Time</p><span>Within 24 hours</span></div>
+            </div>
+          </div>
+          <div class="booking__form reveal-right">
+            <div class="form__row">
+              <div class="form__group">
+                <label>First Name</label>
+                <input type="text" placeholder="John" />
+              </div>
+              <div class="form__group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Doe" />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label>Email Address</label>
+                <input type="email" placeholder="john@example.com" />
+              </div>
+              <div class="form__group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="+1 (555) 000-0000" />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label>Preferred Date</label>
+                <input type="date" />
+              </div>
+              <div class="form__group">
+                <label>Service Type</label>
+                <select>
+                  <option value="">Select a service</option>
+                  <option>Fashion Photography</option>
+                  <option>Wedding Photography</option>
+                  <option>Family Shoots</option>
+                  <option>Business & Branding</option>
+                  <option>Event Coverage</option>
+                  <option>Portrait Sessions</option>
+                </select>
+              </div>
+            </div>
+            <div class="form__group">
+              <label>Tell Me About Your Vision</label>
+              <textarea placeholder="Describe your project, style preferences, or any specific ideas you have in mind..."></textarea>
+            </div>
+            <button class="form__submit">
+              Send Message <i class="ri-send-plane-line"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 10. CONTACT ===== -->
+    <section id="contact">
+      <div class="section__inner">
+        <span class="section__tag reveal">Get in Touch</span>
+        <h2 class="section__title reveal">Contact<br><span>Information</span></h2>
+        <div class="divider reveal"></div>
+        <div class="contact__grid">
+          <div class="contact__card reveal">
+            <div class="contact__icon"><i class="ri-phone-line"></i></div>
+            <h4>Phone</h4>
+            <a href="tel:+15551234567">+1 (555) 123-4567</a>
+          </div>
+          <div class="contact__card reveal">
+            <div class="contact__icon"><i class="ri-mail-line"></i></div>
+            <h4>Email</h4>
+            <a href="mailto:hello@jeremyhutson.com">hello@jeremyhutson.com</a>
+          </div>
+          <div class="contact__card reveal">
+            <div class="contact__icon"><i class="ri-map-pin-line"></i></div>
+            <h4>Location</h4>
+            <p>Los Angeles, California, USA</p>
+          </div>
+          <div class="contact__card reveal">
+            <div class="contact__icon"><i class="ri-time-line"></i></div>
+            <h4>Working Hours</h4>
+            <p>Mon–Sat: 9AM – 7PM</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 11. SOCIAL FEED ===== -->
+    <section id="social">
+      <div class="section__inner">
+        <span class="section__tag reveal">Follow My Journey</span>
+        <h2 class="section__title reveal">Instagram<br><span>Feed</span></h2>
+        <div class="divider reveal"></div>
+        <div class="social__grid reveal">
+          <div class="social__item"><img src="assets/Fashion 1.jpg" alt="Instagram" style="width:100%;height:100%;object-fit:cover;" /><div class="social__hover"><i class="ri-instagram-line"></i></div></div>
+          <div class="social__item"><img src="assets/Fashion 2.jpg" alt="Instagram" style="width:100%;height:100%;object-fit:cover;" /><div class="social__hover"><i class="ri-instagram-line"></i></div></div>
+          <div class="social__item"><img src="assets/Branding 3.jpg" alt="Instagram" style="width:100%;height:100%;object-fit:cover;" /><div class="social__hover"><i class="ri-instagram-line"></i></div></div>
+          <div class="social__item"><img src="assets/wedding 2.jpg" alt="Instagram" style="width:100%;height:100%;object-fit:cover;" /><div class="social__hover"><i class="ri-instagram-line"></i></div></div>
+          <div class="social__item"><img src="assets/event 2.jpg" alt="Instagram" style="width:100%;height:100%;object-fit:cover;" /><div class="social__hover"><i class="ri-instagram-line"></i></div></div>
+          <div class="social__item"><img src="assets/Branding 4.jpg" alt="Instagram" style="width:100%;height:100%;object-fit:cover;" /><div class="social__hover"><i class="ri-instagram-line"></i></div></div>
+        </div>
+        <div class="social__follow">
+          <a href="https://instagram.com" target="_blank"><i class="ri-instagram-line"></i> Follow @jeremyhutson</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 12. BLOG ===== -->
+    <section id="blog">
+      <div class="section__inner">
+        <span class="section__tag reveal">Tips & Stories</span>
+        <h2 class="section__title reveal">Latest From<br><span>The Blog</span></h2>
+        <div class="divider reveal"></div>
+        <div class="blog__grid">
+
+          <div class="blog__card reveal">
+            <div class="blog__img" style="background:none;padding:0;">
+              <img src="assets/Fashion 4.jpg" alt="Blog 1" style="width:100%;height:100%;object-fit:cover;" />
+              <div class="blog__tag">TIPS</div>
+            </div>
+            <div class="blog__body">
+              <div class="blog__meta">January 15, 2025 · 5 min read</div>
+              <h3>10 Best Poses for Stunning Fashion Photoshoots</h3>
+              <p>Discover the most flattering and dynamic poses that bring out confidence and character in every model.</p>
+              <a href="#" class="blog__readmore">Read More <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+
+          <div class="blog__card reveal">
+            <div class="blog__img" style="background:none;padding:0;">
+              <img src="assets/event 1.jpg" alt="Blog 2" style="width:100%;height:100%;object-fit:cover;" />
+              <div class="blog__tag">LIGHTING</div>
+            </div>
+            <div class="blog__body">
+              <div class="blog__meta">February 3, 2025 · 7 min read</div>
+              <h3>How to Use Natural Light Like a Professional Photographer</h3>
+              <p>Master the golden hour, blue hour, and everything in between to create breathtaking outdoor portraits.</p>
+              <a href="#" class="blog__readmore">Read More <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+
+          <div class="blog__card reveal">
+            <div class="blog__img" style="background:none;padding:0;">
+              <img src="assets/Branding 2.jpg" alt="Blog 3" style="width:100%;height:100%;object-fit:cover;" />
+              <div class="blog__tag">BEHIND THE SCENES</div>
+            </div>
+            <div class="blog__body">
+              <div class="blog__meta">March 12, 2025 · 4 min read</div>
+              <h3>A Day in the Life: Shooting a High-Fashion Editorial</h3>
+              <p>From mood board to final edit — come behind the lens for a full day on a fashion magazine shoot.</p>
+              <a href="#" class="blog__readmore">Read More <i class="ri-arrow-right-line"></i></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="footer__main">
+        <div class="footer__brand">
+          <img src="assets/logo.png" alt="Logo" onerror="this.style.display='none'"/>
+          <p>Capturing life's most extraordinary moments with passion, precision, and an eye for the extraordinary. Based in Los Angeles, available worldwide.</p>
+          <div class="footer__social">
+            <a href="#"><i class="ri-instagram-line"></i></a>
+            <a href="#"><i class="ri-facebook-fill"></i></a>
+            <a href="#"><i class="ri-youtube-fill"></i></a>
+            <a href="#"><i class="ri-dribbble-fill"></i></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Fashion Photography</a></li>
+            <li><a href="#">Wedding Photography</a></li>
+            <li><a href="#">Family Shoots</a></li>
+            <li><a href="#">Business Branding</a></li>
+            <li><a href="#">Event Coverage</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+15551234567"><i class="ri-phone-line" style="margin-right:6px"></i>+1 (555) 123-4567</a></li>
+            <li><a href="mailto:hello@jeremyhutson.com"><i class="ri-mail-line" style="margin-right:6px"></i>hello@jeremyhutson.com</a></li>
+            <li><a href="#"><i class="ri-map-pin-line" style="margin-right:6px"></i>Los Angeles, CA</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 <span>Nethasha De Silva. </span>. All rights reserved. Crafted with <span>♥</span></p>
+      </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+      <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <script src="main.js"></script>
+  </body>
+</html>
